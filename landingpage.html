@@ -156,14 +156,14 @@
     document.addEventListener("DOMContentLoaded", function () {
       let user = localStorage.getItem("loggedInUser");
       if (!user) {
-        window.location.href = "login.html"; 
+        window.location.href = "index.html"; 
       } else {
         document.querySelector("h1.display-3").innerText = "Welcome, " + user + "!";
       }
 
       document.getElementById("logoutBtn").addEventListener("click", function() {
         localStorage.removeItem("loggedInUser");
-        window.location.href = "login.html";
+        window.location.href = "index.html";
       });
     });
   </script>
